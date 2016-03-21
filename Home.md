@@ -8,7 +8,7 @@ Scalacの高速化を考えるWiki
 - [x] ListBufferをArrayBufferにする。あまり変わらなかった。
 - [ ] @inlineを使う等して高速化する。
 - [ ] ビジターパターン的な所の無駄なトラバース処理を消してみる。
-- [x] OCamlとScalaのmatchの速度のベンチマークを取ってみる。
+- [x] OCamlとScalaのmatchの速度のベンチマークを取ってみる。[match](https://github.com/hsk/scalac_optimize/tree/master/match)
 
     大差ない事が分かった。
     ActionScript3コンパイラよりHaxeが速かった。
