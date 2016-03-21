@@ -1,5 +1,8 @@
 Scalacの高速化を考えるWiki
 
+- [x] IntelliJをインストールする。
+- [ ] IntelliJでScalacのプロジェクトを作成する。
+- [ ] プロファイラの結果を見てみる。
 - [x] matchをテーブルジャンプする。バージョンは忘れたけどバイナリ作ってみたけどやってみたら遅かった。
 - [x] ArrayBufferをListBufferにする。あまり変わらなかった。
 - [ ] @inlineを使う等して高速化する。
