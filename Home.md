@@ -4,7 +4,7 @@ Scalacの高速化を考えるWiki
 - [ ] IntelliJでScalacのプロジェクトを作成する。
 - [ ] プロファイラの結果を見てみる。
 - [x] matchをテーブルジャンプする。バージョンは忘れたけどバイナリ作ってみたけどやってみたら遅かった。
-- [x]ListBufferをArrayBufferにする。あまり変わらなかった。
+- [x] ListBufferをArrayBufferにする。あまり変わらなかった。
 - [ ] @inlineを使う等して高速化する。
 - [ ] ビジターパターン的な所の無駄なトラバース処理を消してみる。
 - [ ] OCamlとScalaのmatchの速度のベンチマークを取ってみる。
