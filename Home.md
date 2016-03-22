@@ -17,5 +17,7 @@ Scalacの高速化を考えるWiki
 
 - [ ] LLVM化で起動速度アップ
 - [ ] 動的に型を解決するようにして動的実行する事でコンパイル時間を無くす。
-- [ ] https://github.com/solodon4/Mach7 を参考に様々なデータについてのベンチマークを取ってみる。
 
+   https://github.com/hsk/scalac_optimize/issues/1 で詳しく議論してみます。
+
+- [ ] https://github.com/solodon4/Mach7 を参考に様々なデータについてのベンチマークを取ってみる。
